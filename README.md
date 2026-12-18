@@ -35,3 +35,10 @@ Para BENEFICIARIO: tenemos que sus atributos propios son dni, y nCupones.
 
 Para ADMINISTRADOR: tenemos que no tiene como tal atributos propios pero su rol es importante. 
 
+Por otro lado, tenemos dos clases mas: Reserva y Pack. 
+
+En pack, iniciamos dándole atributos propios = un numero de id, único por paquete. Luego contadorId, que como ya vimos en otras clases es static, es decir, se comporta de igual manera para todos los objetos de la clase, y se incrementa cada vez que hay un pack nuevo. También definimos un objeto comercio, porque obviamente cada pack tiene que tener la información respectiva del comercio que la esta ofreciendo. Y ya luego tiene atributos un poco mas informativo sobre lo que contiene el pack como tal su descripción, los alergenos y la franja horaria en la que puede ser recogida.
+
+Por otro lado, tenemos Reserva, el cual tambien tiene informacion del comercio, tiene un codigo identificador de la reserva, tambien tiene un objeto llamado comercio para poder tener la informacion del comercio la que esta relacionada. Tambien tiene un atributo de codigo de recogida que es el que utilizara el cliente para poder retirar el pack. 
+
+
