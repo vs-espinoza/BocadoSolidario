@@ -1,5 +1,5 @@
 package modelo;
 
 public enum EstadoReserva {
-	PENDIENTE, VALIDADO, RECHAZADO
+	PENDIENTE, CONFIRMADA, CANCELADO, COMPLETADO
 }
